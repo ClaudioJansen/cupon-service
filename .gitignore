@@ -1,0 +1,50 @@
+# Build
+target/
+build/
+out/
+
+# Maven
+pom.xml.tag
+pom.releaseBackup
+pom.next
+release.properties
+dependency-reduced-pom.xml
+.mvn/wrapper/maven-wrapper.jar
+!.mvn/wrapper/maven-wrapper.jar
+
+# Gradle (caso use no futuro)
+.gradle/
+gradle-app.setting
+!gradle-app.setting
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Spring Boot
+*.pid
+*.seed
+*.pid.lock
+
+# Env / secrets
+.env
+.env.local
+*.env
